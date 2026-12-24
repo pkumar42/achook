@@ -22,4 +22,4 @@ The UI has chat with matter-scoped search, source filenames, document upload, an
 
 **Prototype security:** sign-in is deferred. Matter IDs are user-entered labels, not access control; do not use this UI with confidential or production legal data until Entra ID authentication and matter-level authorization are added.
 
-See [`PROJECT_PLAN.md`](PROJECT_PLAN.md) and [`chatbot/orchestrator/readme.md`](chatbot/orchestrator/readme.md).
+See [`PROJECT_PLAN.md`](PROJECT_PLAN.md) and [`../../backend/orchestrator/readme.md`](../../backend/orchestrator/readme.md).

@@ -1,0 +1,56 @@
+{
+  "projectType": "webapp",
+  "setup": [
+    {
+      "command": "npm",
+      "args": ["ci"],
+      "timeoutSeconds": 600
+    }
+  ],
+  "assertions": [
+    {
+      "name": "ui-production-build",
+      "kind": "process",
+      "command": "npm",
+      "args": ["run", "build"],
+      "verificationMethod": "exit-code",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "tests-pass",
+      "kind": "process",
+      "command": "npm",
+      "args": ["test"],
+      "verificationMethod": "test-results",
+      "expected": "0",
+      "timeoutSeconds": 300
+    },
+    {
+      "name": "ui-home-200",
+      "kind": "http-probe",
+      "startCommand": "npm",
+      "startArgs": ["run", "dev", "--", "--host", "127.0.0.1", "--port", "5176", "--strictPort"],
+      "url": "http://127.0.0.1:5176/",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    },
+    {
+      "name": "orchestrator-health-200",
+      "kind": "http-probe",
+      "startCommand": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\backend\\orchestrator\\.venv\\Scripts\\python.exe",
+      "startArgs": ["-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "8001"],
+      "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\backend\\orchestrator",
+      "env": {
+        "USE_MOCK_SERVICES": "true",
+        "DISABLE_GRAPH_CHECKPOINTS": "true",
+        "CORS_ORIGINS": "http://127.0.0.1:5176"
+      },
+      "url": "http://127.0.0.1:8001/api/health",
+      "verificationMethod": "http-status",
+      "expected": "200",
+      "timeoutSeconds": 120
+    }
+  ]
+}

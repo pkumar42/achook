@@ -1,0 +1,207 @@
+{
+  "planHash": "18c45da7edb92ec3211e36fe8e2d2d504b8ad41f5724acdcfc3ec52240f348ed",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-24T02:24:01.7492614Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 39639,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "ui-production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E legal-ai-chat-ui@0.1.0 build\r\n\u003E tsc --noEmit -p tsconfig.json \u0026\u0026 vite build\r\n\r\n\u001B[36mvite v6.4.6 \u001B[32mbuilding for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 27 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/\u001B[22m\u001B[32mindex.html                 \u001B[39m\u001B[1m\u001B[2m  0.69 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  0.41 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[35massets/index-DEW8x9cA.css  \u001B[39m\u001B[1m\u001B[2m 21.37 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  5.24 kB\u001B[22m\r\n\u001B[2mdist/\u001B[22m\u001B[36massets/index-D-4rsIt9.js   \u001B[39m\u001B[1m\u001B[2m162.38 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 51.21 kB\u001B[22m\r\n\u001B[32m\u2713 built in 4.34s\u001B[39m\r\n",
+        "durationMs": 21060
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E legal-ai-chat-ui@0.1.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 C:/Pawan/code/workspace/achook/achook-ai-parent/ui/legal\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  1 passed (1)\r\n   Start at  22:23:33\r\n   Duration  1.78s (transform 73%, import 17%, tests 7%, worker 2%)\r\n\r\n",
+        "durationMs": 8822,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 1,
+          "testsPassed": 1,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "ui-home-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\r\n\u003Chtml lang=\u0022en\u0022\u003E\r\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\r\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\r\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\r\n    \u003Cmeta name=\u0022theme-color\u0022 content=\u0022#14283d\u0022 /\u003E\r\n    \u003Cmeta name=\u0022description\u0022 content=\u0022Amicus \u2014 a focused legal workspace to manage matters, ask questions, and work with source documents.\u0022 /\u003E\r\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/svg\u002Bxml\u0022 href=\u0022/amicus-mark.svg\u0022 /\u003E\r\n    \u003Ctitle\u003EAmicus \u2014 Legal AI Assistant\u003C/title\u003E\r\n  \u003C/head\u003E\r\n  \u003Cbody\u003E\r\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\r\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.tsx\u0022\u003E\u003C/script\u003E\r\n  \u003C/body\u003E\r\n\u003C/html\u003E\r\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E legal-ai-chat-ui@0.1.0 dev\r\n\u003E vite --host 127.0.0.1 --port 5176 --strictPort\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v6.4.6\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m2292\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5176\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 4873
+      },
+      {
+        "name": "orchestrator-health-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n{\u0022status\u0022:\u0022ok\u0022}\n--- server output ---\nC:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\backend\\orchestrator\\.venv\\Lib\\site-packages\\langgraph\\checkpoint\\base\\__init__.py:18: LangChainPendingDeprecationWarning: The default value of \u0060allowed_objects\u0060 will change in a future version. Pass an explicit value (e.g., allowed_objects=\u0027messages\u0027 or allowed_objects=\u0027core\u0027) to suppress this warning.\r\n  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer\r\nINFO:     Started server process [12320]\r\nINFO:     Waiting for application startup.\r\nMock services enabled; documents and indexing state are in memory only.\r\nINFO:     Application startup complete.\r\nINFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL\u002BC to quit)\r\nINFO:     127.0.0.1:56236 - \u0022GET /api/health HTTP/1.1\u0022 200 OK\r\n",
+        "durationMs": 21365
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "ci"
+        ],
+        "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\ui\\legal",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 30336,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 0,
+          "Failure": null
+        }
+      },
+      {
+        "source": "ui-production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\ui\\legal",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 35748,
+          "Completed": true,
+          "ProcessesObserved": 13,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\ui\\legal",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 12700,
+          "Completed": true,
+          "ProcessesObserved": 14,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "ui-home-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "5176",
+          "--strictPort"
+        ],
+        "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\ui\\legal",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "C:\\Program Files\\nodejs\\node.EXE",
+        "nodeVersion": "v26.15.1",
+        "packageManager": "npm",
+        "packageManagerExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+        "packageManagerVersion": "11.21.3",
+        "cleanup": {
+          "RootProcessId": 35712,
+          "Completed": true,
+          "ProcessesObserved": 12,
+          "ProcessesTerminated": 6,
+          "Failure": null
+        }
+      },
+      {
+        "source": "orchestrator-health-200",
+        "resolvedExecutable": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\backend\\orchestrator\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "uvicorn",
+          "app.main:app",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8001"
+        ],
+        "cwd": "C:\\Pawan\\code\\workspace\\achook\\achook-ai-parent\\backend\\orchestrator",
+        "env": {
+          "USE_MOCK_SERVICES": "true",
+          "DISABLE_GRAPH_CHECKPOINTS": "true",
+          "CORS_ORIGINS": "http://127.0.0.1:5176"
+        },
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": null,
+        "nodeVersion": null,
+        "packageManager": null,
+        "packageManagerExecutable": null,
+        "packageManagerVersion": null,
+        "cleanup": {
+          "RootProcessId": 1956,
+          "Completed": true,
+          "ProcessesObserved": 3,
+          "ProcessesTerminated": 3,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}

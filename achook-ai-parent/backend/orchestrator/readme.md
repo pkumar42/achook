@@ -57,4 +57,4 @@ Keep tokens/headers out of committed configuration; inject credentials using Con
 - Host the Vite UI in Azure Static Web Apps and set `VITE_API_URL` to the deployed API URL. Configure API CORS to that exact origin.
 - Add Entra ID auth and matter-level authorization before any production/legal-data deployment.
 
-See [`../../PROJECT_PLAN.md`](../../PROJECT_PLAN.md) for the architecture and delivery plan.
+See [`../../ui/legal/PROJECT_PLAN.md`](../../ui/legal/PROJECT_PLAN.md) for the architecture and delivery plan.

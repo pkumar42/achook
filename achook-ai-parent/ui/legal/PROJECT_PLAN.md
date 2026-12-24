@@ -3,7 +3,7 @@
 ## Target layout
 
 - `achook-ai-parent/ui/legal/` — user-facing legal AI chat and document upload/search UI.
-- `achook-ai-parent/ui/legal/chatbot/orchestrator/` — Python service that runs LangGraph workflows, calls LLMs, and brokers approved MCP tools.
+- `achook-ai-parent/backend/orchestrator/` — Python service that runs LangGraph workflows, calls LLMs, and brokers approved MCP tools.
 
 The workspace currently has no repository checkout. These paths mirror the requested locations in `pkumar42/achook`; changes here will need to be copied into or made from a local checkout before they can be pushed.
 
